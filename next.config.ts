@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output:'export',
   images:{
-    unoptizimed:true,},
+    unoptimized:true,},
   experimental: {
     agentFeedback: true,
   },
