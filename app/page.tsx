@@ -71,8 +71,8 @@ const Page = () => {
       <div
         className={`w-full h-64 bg-cover bg-center ${
           light
-            ? "bg-[url('/images/bg-desktop-light.jpg')]"
-            : "bg-[url('/images/bg-desktop-dark.jpg')]"
+            ? "bg-[url('/todo-next-js-fronted/images/bg-desktop-light.jpg')]"
+            : "bg-[url('/todo-next-js-fronted/images/bg-desktop-dark.jpg')]"
         }`}
       ></div>
 
@@ -80,7 +80,7 @@ const Page = () => {
         <h1 className="text-3xl font-bold text-white py-3.5 tracking-[0.6em]">TODO</h1>
         <button className="cursor-pointer" onClick={() => setlight(!light)}>
           <img
-            src={light ? '/images/icon-moon.svg' : '/images/icon-sun.svg'}
+            src={light ? '/todo-next-js-fronted/images/icon-moon.svg' : '/todo-next-js-fronted/images/icon-sun.svg'}
             alt={light ? 'Switch to dark mode' : 'Switch to light mode'}
           />
         </button>
@@ -142,7 +142,7 @@ const Page = () => {
                     onClick={() => deletdata(t.id)}
                     className="text-red-500 hover:text-red-700 cursor-pointer"
                   >
-                    <img src="/images/icon-cross.svg" alt="Delete" />
+                    <img src="/todo-next-js-fronted/images/icon-cross.svg" alt="Delete" />
                   </button>
                 </div>
               </li>
