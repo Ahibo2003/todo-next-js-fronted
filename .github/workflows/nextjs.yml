@@ -29,8 +29,8 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
-      - name: Build with Next.js
-        run: npx next build && touch ./out/.nojekyll
+    -  name: Build with Next.js
+        run: npx next build && mkdir -p ./out && touch ./out/.nojekyll
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
