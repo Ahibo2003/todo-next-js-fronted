@@ -13,7 +13,7 @@ const Page = () => {
   const [light, setlight] = useState(false);
 
   const fetchdata = async () => {
-    const res = await fetch('http://127.0.0.1:8000/api/tasks');
+    const res = await fetch('https://todo-laravel-backend.onrender.com/api/tasks');
     const data = await res.json();
     settodo(data);
   };
@@ -23,7 +23,7 @@ const Page = () => {
   }, []);
 
   const addtodo = async (title: string) => {
-    const res = await fetch('http://127.0.0.1:8000/api/tasks', {
+    const res = await fetch('https://todo-laravel-backend.onrender.com/api/tasks', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -36,7 +36,7 @@ const Page = () => {
   };
 
   const deletdata = async (id: number) => {
-    await fetch("http://127.0.0.1:8000/api/tasks/" + id, {
+    await fetch("https://todo-laravel-backend.onrender.com/api/tasks/" + id, {
       method: 'DELETE',
       headers: {
         'Content-Type': 'application/json',
@@ -47,7 +47,7 @@ const Page = () => {
   };
 
   const updatetodo = async (id: number, updatedFields: { title?: string; completed?: boolean }) => {
-    const res = await fetch("http://127.0.0.1:8000/api/tasks/" + id, {
+    const res = await fetch("https://todo-laravel-backend.onrender.com/api/tasks/" + id, {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',
